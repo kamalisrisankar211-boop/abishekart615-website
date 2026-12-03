@@ -1,5 +1,5 @@
 // ===== Supabase values inga paste pannunga =====
-const SUPABASE_URL = "woakmuykquovppuvlgic";
+const SUPABASE_URL = "https://woakmuykquovppuvlgic.supabase.co";
 const SUPABASE_KEY = "sb_publishable_eVMDw3739klTG6Sx4IZiIA_bjoS5UwT";
 const BUCKET = "videos";
 const MAX_MB = 50;
